@@ -482,3 +482,96 @@ th { background: var(--paper-alt); font-weight: 600; }
   .hero { padding: 42px 0 38px; }
   .section { padding: 38px 0; }
 }
+
+/* ------------------------------------------------------- formulaires
+
+   Ajoutés pour la page /supprimer-compte/. Même parti pris que le reste :
+   champs larges, contraste élevé, pas d'animation. Les règles `button`
+   sont nécessaires parce que .btn avait été écrit pour des <a> — un
+   <button> n'hérite ni de la police, ni du curseur. */
+
+.form { margin: 0 0 24px; max-width: 30rem; }
+
+.field { margin: 0 0 16px; }
+
+.field label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin: 0 0 6px;
+}
+
+.field input {
+  display: block;
+  width: 100%;
+  font-family: var(--sans);
+  font-size: 16.5px;            /* 16px minimum : en dessous, iOS zoome au focus */
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 12px 14px;
+}
+
+.field input:focus-visible { border-color: var(--focus); }
+.field input:disabled { background: var(--paper-alt); color: var(--ink-muted); }
+
+button.btn {
+  font-family: var(--sans);
+  font-size: 15.5px;
+  cursor: pointer;
+}
+
+button.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.form-error {
+  color: var(--accent);
+  font-size: 15.5px;
+  font-weight: 600;
+  margin: 0 0 14px;
+}
+
+.muted { color: var(--ink-muted); font-size: 15.5px; }
+
+.lien-bouton {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: var(--sans);
+  font-size: 15.5px;
+  color: var(--focus);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.lien-bouton:disabled { color: var(--ink-muted); text-decoration: none; cursor: default; }
+
+.code-cases {
+  display: flex;
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
+.code-case {
+  width: 100%;
+  max-width: 56px;
+  height: 60px;
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1.5px solid var(--line);
+  border-radius: 4px;
+  padding: 0;
+}
+
+.code-case-remplie { border-color: var(--accent); }
+.code-case:disabled { background: var(--paper-alt); }
+
+@media (max-width: 420px) {
+  .code-cases { gap: 6px; }
+  .code-case { height: 54px; font-size: 20px; }
+}
