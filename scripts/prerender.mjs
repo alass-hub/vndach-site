@@ -25,14 +25,12 @@ const SSR = path.resolve('.ssr');
    canonique du sitemap, et à vos liens internes. */
 const PAGES = [
   { path: '/', title: 'Vndach — Informations officielles', description: "Site d'information officiel de Vndach : conditions, confidentialité, règles de la communauté et guides." },
-  { path: '/cgu', title: "Conditions générales d'utilisation — Vndach", description: "Les conditions générales d'utilisation de Vndach : droits et obligations des utilisateurs, achats, ventes et paiements." },
+  { path: '/cgu', title: "Conditions générales d'utilisation — Vndach", description: "Les conditions générales d'utilisation de Vndach : droits et obligations des utilisateurs, annonces, rôle de la plateforme et modération." },
   { path: '/confidentialite', title: 'Politique de confidentialité — Vndach', description: 'Comment Vndach collecte, utilise et protège vos données personnelles.' },
-  { path: '/bons-achat', title: "Bons d'achat — Vndach", description: "Tout savoir sur les bons d'achat Vndach : fonctionnement, utilisation et conditions." },
   { path: '/regles-communaute', title: 'Règles de la communauté — Vndach', description: 'Les règles de bonne conduite à respecter sur Vndach pour une communauté sûre et respectueuse.' },
-  { path: '/guides', title: "Guides d'utilisation — Vndach", description: 'Tous les guides Vndach : acheter, vendre, créer du contenu, protéger sa vie privée et signaler un problème.' },
-  { path: '/guides/acheter', title: 'Guide : acheter sur Vndach', description: 'Comment acheter en toute sécurité sur Vndach, étape par étape.' },
-  { path: '/guides/vendre', title: 'Guide : vendre sur Vndach', description: 'Comment publier vos produits et vendre sur Vndach.' },
-  { path: '/guides/creer', title: 'Guide : créer du contenu sur Vndach', description: 'Publier des posts, des stories et animer votre communauté sur Vndach.' },
+  { path: '/guides', title: "Guides d'utilisation — Vndach", description: 'Tous les guides Vndach : acheter, vendre, protéger sa vie privée et signaler un problème.' },
+  { path: '/guides/acheter', title: 'Guide : acheter sur Vndach', description: 'Repérer une annonce sérieuse, organiser une rencontre sûre et payer au bon moment.' },
+  { path: '/guides/vendre', title: 'Guide : vendre sur Vndach', description: 'Comment publier vos annonces, choisir votre audience et organiser une remise sûre.' },
   { path: '/guides/confidentialite', title: 'Guide : gérer sa confidentialité — Vndach', description: 'Les réglages pour contrôler qui voit vos informations sur Vndach.' },
   { path: '/guides/donnees-mobiles', title: 'Guide : économiser ses données mobiles — Vndach', description: 'Réduire la consommation de données mobiles dans Vndach.' },
   { path: '/guides/signaler', title: 'Guide : signaler un problème — Vndach', description: 'Comment signaler un contenu, un utilisateur ou un problème sur Vndach.' },
