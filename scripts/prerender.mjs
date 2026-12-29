@@ -39,6 +39,7 @@ const PAGES = [
   { path: '/partenaires', title: 'Partenaires — Vndach', description: 'Les partenaires de Vndach et comment devenir partenaire.' },
   { path: '/mentions-legales', title: 'Mentions légales — Vndach', description: "Les mentions légales de Vndach : éditeur, hébergeur et contact." },
   { path: '/contact', title: 'Contact — Vndach', description: "Contactez l'équipe Vndach : support, questions et demandes." },
+  { path: '/supprimer-compte', title: 'Supprimer mon compte — Vndach', description: "Supprimez définitivement votre compte Vndach et vos données depuis le web, sans installer l'application." },
 ];
 
 /* Seuil volontairement bas : il n'attrape que le rendu réellement vide.
