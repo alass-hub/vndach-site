@@ -3,6 +3,7 @@ import Layout from './components/Layout';
 import DocPage from './components/DocPage';
 import Home from './pages/Home';
 import GuidesIndex from './pages/GuidesIndex';
+import SupprimerCompte from './pages/SupprimerCompte';
 import NotFound from './pages/NotFound';
 import { allDocs } from './content';
 
@@ -12,6 +13,11 @@ export default function App() {
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="guides" element={<GuidesIndex />} />
+
+        {/* Page interactive, et non un document de content/ : elle appelle le
+            backend PHP. Exigée par Google Play, qui veut une adresse publique
+            de suppression accessible sans installer l'application. */}
+        <Route path="supprimer-compte" element={<SupprimerCompte />} />
 
         {/* Une route par document : ajouter un texte dans content/
             suffit à le publier, sans toucher au routeur. */}
