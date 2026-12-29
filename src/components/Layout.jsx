@@ -73,7 +73,6 @@ export default function Layout() {
               <ul>
                 <li><Link to="/cgu/">Conditions générales</Link></li>
                 <li><Link to="/confidentialite/">Politique de confidentialité</Link></li>
-                <li><Link to="/bons-achat/">Règlement des bons d'achat</Link></li>
                 <li><Link to="/regles-communaute/">Règles de la communauté</Link></li>
               </ul>
             </div>
