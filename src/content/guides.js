@@ -2,73 +2,94 @@
    Guides pratiques.
    Chaque guide indique le chemin exact dans l'application : c'est ce que
    les gens cherchent réellement quand ils arrivent sur un site d'aide.
+
+   Version sans paiement intégré : la transaction se conclut entre les
+   personnes. Les guides « acheter » et « vendre » décrivent donc des
+   précautions, et non une protection fournie par la plateforme.
    ========================================================================== */
 
 export const guideAcheteur = {
   slug: 'guides/acheter/',
   title: 'Acheter en sécurité',
   category: 'Guides',
-  updated: '9 octobre 2026',
+  updated: '29 décembre 2026',
   summary:
-    "Comment commander sur Vndach, ce que protège le paiement séquestré, et les trois erreurs qui vous feraient perdre cette protection.",
+    "Vndach met en relation : le règlement et la remise se font entre vous et le vendeur. Voici comment repérer une annonce sérieuse, organiser une rencontre sûre, et l'erreur unique qui cause presque toutes les escroqueries.",
   sections: [
     {
-      id: 'commander',
-      title: 'Passer une commande',
+      id: 'comprendre',
+      title: 'Ce que fait Vndach, et ce qu\'il ne fait pas',
+      blocks: [
+        { p: "Vndach publie des annonces et vous permet d'écrire au vendeur. L'application ne prend pas votre argent, ne le conserve pas et ne le transmet pas. Il n'y a ni séquestre, ni code de validation, ni remboursement par la plateforme." },
+        { warning: "Cela signifie qu'aucune somme ne peut être bloquée ni récupérée par Vndach. Votre protection, c'est de ne payer qu'au moment où vous recevez le bien, après l'avoir vérifié. C'est la règle qui compte le plus dans cette page." },
+      ],
+    },
+    {
+      id: 'reperer',
+      title: 'Repérer une annonce sérieuse',
       blocks: [
         {
           steps: [
-            "Ouvrez la fiche du produit et vérifiez la description, les photographies et la zone de livraison.",
-            "Appuyez sur « Ajouter au panier », puis ouvrez votre panier.",
-            "Vérifiez que le prix affiché inclut la livraison : c'est une obligation du vendeur.",
-            "Validez le paiement dans l'application, par Mobile Money ou avec vos bons d'achat.",
-            "Suivez l'état de la commande depuis Profil → Mes commandes.",
+            "Ouvrez l'annonce et lisez la description en entier : une annonce sérieuse décrit l'état réel du bien, pas seulement ses qualités.",
+            "Regardez les photographies : demandez-en d'autres, prises sur le moment, si elles ressemblent à des images de catalogue.",
+            "Ouvrez le profil du vendeur : ancienneté du compte, autres annonces, cohérence de l'ensemble.",
+            "Écrivez-lui dans la messagerie de l'application et posez des questions précises sur le bien.",
+            "Comparez le prix à celui du marché : un écart important sur un bien recherché est un signal, pas une aubaine.",
           ],
         },
+        { note: "Gardez les échanges dans la messagerie de l'application. S'il faut signaler le compte plus tard, ces messages restent consultables ; une conversation menée ailleurs ne laisse aucune trace exploitable." },
       ],
     },
     {
-      id: 'sequestre',
-      title: "Ce que protège le paiement dans l'application",
-      blocks: [
-        { p: "Votre argent n'est pas versé au vendeur au moment du paiement. Il est bloqué en séquestre par la plateforme." },
-        { p: "Le vendeur ne reçoit sa somme que lorsque vous confirmez la réception du produit et que vous lui communiquez le code de validation, ou automatiquement trois jours après la livraison signalée si vous ne contestez pas." },
-        { warning: "Ne donnez jamais le code de validation avant d'avoir reçu le colis et vérifié son contenu. Un vendeur qui réclame le code avant la remise tente de vous escroquer : refusez et signalez-le." },
-      ],
-    },
-    {
-      id: 'reception',
-      title: 'À la réception du colis',
+      id: 'rencontre',
+      title: 'Organiser la rencontre',
       blocks: [
         {
           list: [
-            "Ouvrez et vérifiez le produit devant le livreur quand c'est possible.",
-            "Ne payez aucun supplément de livraison : les frais étaient inclus dans votre paiement.",
-            "Si le produit est conforme, confirmez la réception dans l'application et donnez le code.",
-            "Si le produit est cassé, non conforme ou contrefait, refusez-le et ne donnez pas le code. La transaction s'annule automatiquement sous trois jours.",
+            "Proposez un lieu public et fréquenté, aux heures ouvrables : une place, une station, l'entrée d'un marché.",
+            "Faites-vous accompagner si le montant est important.",
+            "Prévenez un proche du lieu et de l'heure.",
+            "Évitez les domiciles, les ruelles et les rendez-vous de nuit.",
+            "Si le vendeur refuse toute rencontre et exige un paiement d'avance, renoncez : c'est le schéma d'escroquerie le plus courant.",
           ],
         },
       ],
     },
     {
-      id: 'retour',
-      title: 'Retourner un produit',
+      id: 'verifier',
+      title: 'Vérifier avant de payer',
       blocks: [
-        { p: "Vous disposez de sept jours calendaires après la réception pour retourner un produit sans avoir à vous justifier. Le produit doit être neuf, non utilisé, dans son emballage d'origine." },
-        { p: "Les frais de retour physique sont à votre charge. Une fois le retour reçu et constaté conforme par le vendeur, vos bons d'achat sont intégralement recrédités." },
-        { path: "Profil → Mes commandes → la commande concernée → Demander un retour." },
+        {
+          steps: [
+            "Examinez le bien à la lumière du jour, sous tous les angles.",
+            "S'il est électronique, mettez-le en marche : écran, son, charge, connexions, appareil photo.",
+            "Vérifiez les accessoires, la boîte, les numéros de série et, quand ils existent, la facture ou la garantie.",
+            "Comparez avec la description de l'annonce, point par point.",
+            "Ne réglez qu'ensuite, et contre remise effective du bien.",
+          ],
+        },
+        { p: "Si le bien ne correspond pas, vous n'êtes tenu à rien : vous n'avez encore rien payé. Repartez, et signalez l'annonce si elle était trompeuse." },
       ],
     },
     {
       id: 'erreurs',
       title: 'Les trois erreurs à ne pas commettre',
       blocks: [
-        { h3: '1. Accepter de « passer en direct »' },
-        { p: "Si un vendeur vous propose de payer par un autre moyen ou de conclure sur une autre application, vous perdez toute protection : pas de séquestre, pas de litige possible, pas de remboursement. Signalez-le." },
-        { h3: '2. Envoyer de l\'argent sur un Mobile Money personnel' },
-        { p: "La plateforme ne rembourse jamais une somme envoyée directement au numéro personnel d'un vendeur. Ce type de transfert est irréversible." },
-        { h3: '3. Donner le code avant réception' },
-        { p: "Le code débloque définitivement les fonds. Une fois transmis, il n'y a plus de recours." },
+        { h3: "1. Payer avant d'avoir reçu" },
+        { p: "Acompte « pour réserver », frais de livraison à régler d'avance, transfert « de confiance » : sous toutes ses formes, l'avance de fonds est le mode opératoire de la quasi-totalité des escroqueries. Un transfert est irréversible, et Vndach ne peut rien récupérer." },
+        { h3: '2. Céder à la pression' },
+        { p: "Départ imminent, urgence familiale, « un autre acheteur arrive » : l'urgence sert à empêcher la vérification. Une bonne affaire qui ne supporte pas dix minutes de réflexion n'en est pas une." },
+        { h3: '3. Communiquer un code ou un mot de passe' },
+        { p: "Aucun vendeur, aucun livreur et aucun service de Vndach n'a besoin d'un code reçu par SMS, d'un mot de passe ou d'un identifiant de connexion. Toute demande de ce type est une tentative de prise de contrôle de votre compte." },
+      ],
+    },
+    {
+      id: 'apres',
+      title: "Si quelque chose s'est mal passé",
+      blocks: [
+        { p: "Signalez le compte : c'est ce qui permet de retirer l'annonce et de fermer le profil avant qu'il ne fasse d'autres victimes." },
+        { path: "Profil du vendeur → menu « … » → Signaler le compte." },
+        { warning: "Si vous avez perdu de l'argent, subi un vol ou une agression, déposez plainte auprès de la police ou de la gendarmerie. Le signalement dans l'application sanctionne un comportement ; il ne constitue pas une plainte et ne permet pas de récupérer une somme versée." },
       ],
     },
   ],
@@ -78,21 +99,21 @@ export const guideVendeur = {
   slug: 'guides/vendre/',
   title: 'Vendre sur la MarketPlace',
   category: 'Guides',
-  updated: '9 octobre 2026',
+  updated: '29 décembre 2026',
   summary:
-    "Publier une annonce, fixer ses frais de livraison, être payé, et éviter les manquements qui entraînent un bannissement.",
+    "Publier une annonce, choisir qui la voit, organiser une remise sûre, se faire payer directement, et éviter les manquements qui entraînent un bannissement.",
   sections: [
     {
       id: 'publier',
-      title: 'Publier un produit',
+      title: 'Publier une annonce',
       blocks: [
         {
           steps: [
             "Depuis le fil, appuyez sur le bouton « + » au centre de la barre inférieure.",
             "Choisissez « Vendre un produit ».",
-            "Renseignez le nom, la description, le prix, la devise et la catégorie.",
-            "Ajoutez au moins une photographie réelle du produit — pas une image trouvée en ligne.",
-            "Indiquez les frais de livraison par zone, puis publiez.",
+            "Renseignez le nom, la description, le prix demandé, la devise et la catégorie.",
+            "Ajoutez au moins une photographie réelle du bien — pas une image trouvée en ligne.",
+            "Précisez votre zone et vos conditions de remise, puis publiez.",
           ],
         },
         { note: "Votre annonce est analysée avant diffusion, d'abord automatiquement par VndachAI. Une annonce incomplète ou douteuse met plus longtemps à paraître." },
@@ -102,45 +123,42 @@ export const guideVendeur = {
       id: 'audience',
       title: 'Choisir qui voit votre annonce',
       blocks: [
-        { p: "Par défaut, une annonce est diffusée auprès de vos abonnés et des comptes situés dans votre région. C'est généralement le meilleur réglage : un acheteur proche est un acheteur qui commande." },
+        { p: "Par défaut, une annonce est diffusée auprès de vos abonnés et des comptes situés dans votre région. C'est généralement le meilleur réglage : un acheteur proche est un acheteur qui se déplace." },
         { p: "Vous pouvez élargir ou restreindre cette diffusion au moment de la publication, ou définir une valeur par défaut une fois pour toutes." },
         { path: "Paramètres → Publications → Valeurs par défaut (audience, zone cible, réactions masquées)." },
       ],
     },
     {
-      id: 'livraison',
-      title: 'Frais et délai de livraison',
+      id: 'prix',
+      title: 'Annoncer un prix sincère',
+      blocks: [
+        { p: "Le prix affiché engage votre crédibilité. Si vous comptez facturer un transport ou une remise à domicile, dites-le dans l'annonce, pas au moment de la rencontre." },
+        { warning: "Annoncer un prix puis en exiger un autre à la remise est un manquement sanctionné. C'est aussi le meilleur moyen de perdre une vente déjà conclue et de récolter un signalement." },
+        { p: "Retirez l'annonce dès que le bien est vendu. Une annonce qui reste en ligne alors que le bien est parti fait perdre son temps à tout le monde et dégrade votre profil." },
+      ],
+    },
+    {
+      id: 'remise',
+      title: 'Organiser la remise',
       blocks: [
         {
           list: [
-            "Les frais de livraison doivent être inclus dans le prix affiché : vous ne pouvez rien réclamer de plus à la remise du colis.",
-            "Vous pouvez fixer un tarif différent par zone de votre pays.",
-            "Le délai maximum est de trois jours. Au-delà, la transaction est annulée et l'acheteur remboursé.",
+            "Proposez un lieu public et fréquenté, aux heures ouvrables.",
+            "Faites-vous accompagner si le montant est important.",
+            "Apportez le bien complet : accessoires, boîte, facture ou garantie si vous les avez.",
+            "Laissez l'acheteur vérifier et essayer le bien : un acheteur qui a vérifié ne revient pas se plaindre.",
+            "Comptez la somme sur place, avant de vous séparer.",
           ],
         },
-        { p: "Si les frais calculés pour une zone vous semblent erronés, vous pouvez introduire une réclamation auprès du service d'arbitrage en fournissant des preuves." },
+        { note: "Conservez vos propres traces : photographies du bien avant la remise, échanges dans la messagerie de l'application. Vndach n'émet aucun reçu, puisqu'aucune transaction ne passe par l'application." },
       ],
     },
     {
       id: 'paiement',
       title: 'Être payé',
       blocks: [
-        { p: "Les fonds de l'acheteur sont bloqués en séquestre dès sa commande. Vous les recevez sur votre Mobile Money dans deux cas :" },
-        {
-          ordered: [
-            "l'acheteur confirme la réception et vous communique son code de validation, que vous saisissez dans l'application ;",
-            "automatiquement, trois jours après la livraison signalée, si l'acheteur ne conteste pas.",
-          ],
-        },
-        { warning: "Ne demandez jamais le code avant d'avoir remis le produit. Cette pratique est signalée par les acheteurs et entraîne une sanction." },
-      ],
-    },
-    {
-      id: 'litige',
-      title: 'En cas de litige',
-      blocks: [
-        { p: "Conservez systématiquement : des photographies du colis avant expédition, le reçu du livreur, et les échanges avec l'acheteur dans la messagerie de l'application." },
-        { p: "Ces éléments sont examinés par le service d'arbitrage. Si la mauvaise foi de l'acheteur est établie, les fonds vous sont débloqués et son compte peut être sanctionné." },
+        { p: "Le règlement se fait directement entre l'acheteur et vous, selon ce que vous aurez convenu. Vndach n'encaisse rien, ne conserve rien et ne reverse rien." },
+        { warning: "N'expédiez jamais un bien avant d'avoir été payé, et ne vous fiez pas à une capture d'écran de transfert présentée comme preuve : elle se falsifie en quelques secondes. Vérifiez la réception des fonds sur votre propre compte avant de vous dessaisir du bien." },
       ],
     },
     {
@@ -153,8 +171,9 @@ export const guideVendeur = {
             'produits cosmétiques dangereux, notamment les dépigmentants non homologués ;',
             'contrefaçons manifestes ;',
             'armes, drogues, substances interdites ;',
-            'contenus pornographiques, prostitution, traite humaine, vente d\'organes ;',
-            'incitation répétée à conclure hors de la plateforme.',
+            "contenus pornographiques, prostitution, traite humaine, vente d'organes ;",
+            "réclamer un acompte ou des frais à l'avance sans remettre le bien ;",
+            "publier des annonces pour des biens que l'on ne possède pas.",
           ],
         },
       ],
@@ -163,60 +182,8 @@ export const guideVendeur = {
       id: 'informel',
       title: 'Vous vendez sans NINEA ni RCCM',
       blocks: [
-        { p: "C'est prévu. Le vendeur informel donne mandat à Vndach pour générer en son nom un reçu d'achat non professionnel à chaque transaction. Ce reçu matérialise l'opération et sert de justificatif comptable." },
-        { p: "Ce mandat ne vous confère pas la qualité de commerçant et ne préjuge pas de vos obligations fiscales éventuelles." },
-      ],
-    },
-  ],
-};
-
-export const guideCreateur = {
-  slug: 'guides/creer/',
-  title: 'Publier et être récompensé',
-  category: 'Guides',
-  updated: '9 octobre 2026',
-  summary:
-    "Comment fonctionnent les bons d'achat, ce qu'ils permettent, ce qu'ils ne permettent pas, et comment ne pas les perdre.",
-  sections: [
-    {
-      id: 'principe',
-      title: 'Le principe',
-      blocks: [
-        { p: "Vos publications génèrent de l'audience : vues, partages, interactions. Cette audience est convertie en bons d'achat, inscrits sur votre tableau de bord." },
-        { warning: "Un bon d'achat n'est pas de l'argent. Il ne peut ni être retiré, ni converti, ni transféré. Il sert uniquement à acheter sur la MarketPlace de Vndach." },
-      ],
-    },
-    {
-      id: 'validite',
-      title: '90 jours pour les utiliser',
-      blocks: [
-        { p: "Chaque bon est valable quatre-vingt-dix jours à compter de son inscription. Passé ce délai, il disparaît sans compensation possible." },
-        { p: "Les bons les plus anciens sont dépensés en premier lors d'un achat, ce qui limite les pertes." },
-        { path: "Profil → Portefeuille → Mes bons d'achat — pour voir les dates d'expiration." },
-      ],
-    },
-    {
-      id: 'perdre',
-      title: 'Comment on perd ses bons',
-      blocks: [
-        {
-          list: [
-            "audience artificielle : robots, fermes à clics, achats de vues, automatisation ;",
-            "contenu en infraction : contrefaçon, propos haineux, nudité, violation de droits d'auteur ;",
-            "tentative de transfert de bons vers un autre compte, qui entraîne en plus la suspension des deux profils ;",
-            "expiration à quatre-vingt-dix jours ;",
-            "suppression du compte.",
-          ],
-        },
-      ],
-    },
-    {
-      id: 'brouillons',
-      title: 'Préparer ses publications',
-      blocks: [
-        { p: "Une publication commencée et non terminée est enregistrée automatiquement en brouillon sur votre appareil. Vous la retrouvez et la reprenez quand vous voulez." },
-        { path: "Paramètres → Publications → Brouillons." },
-        { note: "Les brouillons restent sur l'appareil où ils ont été écrits. Ils ne sont pas synchronisés et disparaissent si vous désinstallez l'application." },
+        { p: "C'est prévu : la MarketPlace est ouverte aux vendeurs formels comme informels. Publier une annonce ne vous confère pas la qualité de commerçant et ne préjuge pas de vos obligations fiscales éventuelles." },
+        { note: "Vndach ne génère aucun reçu ni justificatif comptable dans cette version, puisque la transaction se conclut hors de l'application. Si vous avez besoin d'une trace écrite, établissez-la vous-même avec l'acheteur au moment de la remise." },
       ],
     },
   ],
@@ -366,7 +333,7 @@ export const guideData = {
     },
     {
       id: 'economiseur',
-      title: '3. L\'économiseur de données',
+      title: "3. L'économiseur de données",
       blocks: [
         { p: "Il plafonne la qualité des vidéos et désactive le préchargement, même en Wi-Fi. Utile si vous partagez une connexion ou si le réseau est lent." },
         { path: "Paramètres → Lecture automatique → Économiseur de données." },
@@ -387,7 +354,7 @@ export const guideSignaler = {
   slug: 'guides/signaler/',
   title: 'Signaler un problème',
   category: 'Guides',
-  updated: '9 octobre 2026',
+  updated: '29 décembre 2026',
   summary:
     "Contenu choquant, arnaque, harcèlement, compte piraté : à qui s'adresser, comment, et ce qui se passe ensuite.",
   sections: [
@@ -410,16 +377,18 @@ export const guideSignaler = {
       id: 'arnaque',
       title: "Une tentative d'arnaque",
       blocks: [
-        { p: "Signalez immédiatement tout vendeur qui vous propose de payer en dehors de l'application, de passer par un autre canal, ou qui réclame le code de validation avant la livraison." },
-        { warning: "N'envoyez jamais d'argent sur un Mobile Money personnel. La plateforme ne peut rien récupérer d'un transfert direct." },
+        { p: "Signalez immédiatement tout compte qui réclame un acompte ou des frais avant toute remise, qui annonce un bien qu'il ne possède pas, ou qui vous demande un code reçu par SMS, un mot de passe ou un identifiant de connexion." },
+        { warning: "N'envoyez jamais d'argent avant d'avoir reçu et vérifié le bien. Un transfert est irréversible, et Vndach ne détenant aucun fonds, la plateforme ne peut ni le bloquer ni le récupérer." },
+        { p: "Conservez les échanges : une conversation tenue dans la messagerie de l'application reste consultable et appuie votre signalement." },
       ],
     },
     {
       id: 'litige',
-      title: 'Un litige sur une commande',
+      title: 'Un désaccord avec un vendeur ou un acheteur',
       blocks: [
-        { p: "Un litige ouvert depuis l'application est examiné par le service d'arbitrage, qui interroge les deux parties. Préparez vos preuves : photographies, échanges, reçu du livreur." },
-        { path: "Profil → Mes commandes → la commande → Ouvrir un litige." },
+        { p: "La transaction s'étant conclue entre vous, le désaccord se règle d'abord entre vous : reprenez contact et exposez précisément ce qui ne correspond pas à ce qui avait été convenu." },
+        { p: "Si l'autre partie ne répond pas ou refuse, signalez le compte. Vndach peut retirer l'annonce et sanctionner le profil, mais ne peut ni arbitrer le différend, ni contraindre à un remboursement, ni récupérer une somme versée." },
+        { warning: "Pour une somme perdue, un bien non remis ou un faux manifeste, la seule voie efficace est le dépôt de plainte auprès de la police ou de la gendarmerie. Présentez-y vos échanges, l'annonce et tout justificatif de versement." },
       ],
     },
     {
@@ -450,7 +419,6 @@ export const guideSignaler = {
 export const guides = [
   guideAcheteur,
   guideVendeur,
-  guideCreateur,
   guideConfidentialite,
   guideData,
   guideSignaler,
